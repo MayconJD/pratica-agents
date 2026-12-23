@@ -114,9 +114,24 @@ def checar_projetos(erros: list[str]) -> None:
                     erros.append(f"{rel}/projeto.yaml: decisão inexistente '{d}'")
 
 
+def checar_fontes(erros: list[str]) -> None:
+    arq = RAIZ / "fontes.yaml"
+    if not arq.exists():
+        erros.append("fontes.yaml: não existe")
+        return
+    for tema in (yaml.safe_load(arq.read_text(encoding="utf-8")) or {}).get("temas", []):
+        for c in tema.get("conceitos") or []:
+            if not (RAIZ / "conceitos" / f"{c}.md").exists():
+                erros.append(f"fontes.yaml: conceito inexistente '{c}' em {tema['nome']}")
+        for f in tema.get("fontes", []):
+            faltam = {"tipo", "titulo", "autor", "url", "idioma"} - set(f)
+            if faltam or not str(f.get("url", "")).startswith("https://"):
+                erros.append(f"fontes.yaml: fonte incompleta em {tema['nome']}: {sorted(faltam) or f.get('url')}")
+
+
 def validar() -> list[str]:
     erros: list[str] = []
-    for checagem in (checar_limites, checar_conceitos, checar_decisoes, checar_projetos, checar_links):
+    for checagem in (checar_limites, checar_conceitos, checar_decisoes, checar_projetos, checar_fontes, checar_links):
         checagem(erros)
     return erros
 

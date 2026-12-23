@@ -27,4 +27,4 @@ jobs:
       - name: Índice gerado está atualizado
         run: |
           python scripts/gerar_indice.py
-          git diff --exit-code -- INDICE.md llms.txt README.md || (echo "Rode python scripts/gerar_indice.py e faça commit." && exit 1)
+          git diff --exit-code -- INDICE.md FONTES.md llms.txt README.md || (echo "Rode python scripts/gerar_indice.py e faça commit." && exit 1)

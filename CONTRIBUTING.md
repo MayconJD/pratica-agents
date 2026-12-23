@@ -43,6 +43,10 @@ Sem `.env`, tudo roda com `MODELO=simulado`: sem chave e sem custo.
 - Dados fictícios. Nada de chaves, dados pessoais ou marcas reais apresentadas como clientes.
 - Conceito novo vai para `conceitos/`, uma vez só; projetos apontam por link.
 
+## Fontes de estudo
+Vídeos, cursos e leituras vão em `fontes.yaml` (título copiado da página, sem tradução).
+Confira com `python scripts/verificar_fontes.py` e gere o `FONTES.md` com `python scripts/gerar_indice.py`.
+
 ## Conceitos e guias
 Um conceito novo segue o formato: o que é, analogia, diagrama Mermaid, quando usar, quando NÃO
 usar, como medir, erro comum e links oficiais. Use o template de issue "Conceito" para propor.

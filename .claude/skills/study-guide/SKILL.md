@@ -33,7 +33,8 @@ Uma decisão por mensagem. Não avance sem a resposta da pessoa (no modo guiado)
 2. **Estudar**: indique exatamente
    - 1 link interno: `conceitos/<arquivo>.md` (ou `decisoes/<guia>.md`);
    - 1 link oficial (o que está em "Links oficiais" do conceito);
-   - 1 prompt de estudo que ela pode colar em qualquer assistente.
+   - 1 prompt de estudo que ela pode colar em qualquer assistente;
+   - se ela preferir vídeo ou curso, o tema correspondente em `FONTES.md` (só o que está lá).
    Exemplo: "Para respostas mais precisas, este projeto pode precisar de uma camada RAG.
    Estude `[RAG básico](conceitos/rag-basico.md)` e me diga: seus dados mudam com que frequência?"
 3. **Perguntar**: 1 pergunta sobre o cenário dela que **não** se responda com sim ou não

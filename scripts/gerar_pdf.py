@@ -149,7 +149,7 @@ def documentos() -> list[tuple[str, list[Path]]]:
     ordem = [RAIZ / "decisoes" / f"{n}.md" for n in ORDEM_DECISOES]
     decisoes = ordem + sorted(set((RAIZ / "decisoes").glob("*.md")) - set(ordem))
     projetos = sorted((RAIZ / "projetos").glob("[0-9]*/README.md"))
-    return [("Conceitos", conceitos + extras), ("Guias de decisão", decisoes), ("Projetos", projetos)]
+    return [("Conceitos", conceitos + extras), ("Guias de decisão", decisoes), ("Projetos", projetos), ("Fontes", [RAIZ / "FONTES.md"])]
 
 
 def titulo(md: Path) -> str:

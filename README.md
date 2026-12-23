@@ -48,6 +48,7 @@ No Claude Code, dentro da pasta: `/study-guide 01` (modo `guiado`) ou `/study-gu
 <!-- indice:fim -->
 
 Conceitos, guias de decisão e onde cada conceito aparece: [INDICE.md](INDICE.md).
+Vídeos, cursos, leituras e links oficiais para estudar, por tema: [FONTES.md](FONTES.md).
 
 ## Como o repositório está organizado
 | pasta | conteúdo |

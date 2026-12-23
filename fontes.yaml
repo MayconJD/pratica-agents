@@ -1,0 +1,65 @@
+# Fontes curadas (vídeos, cursos e leituras além dos links oficiais dos conceitos).
+# FONTES.md é gerado daqui + da seção "Links oficiais" de cada conceito: python scripts/gerar_indice.py
+# Antes de incluir: confira o link com  python scripts/verificar_fontes.py
+# Títulos copiados da própria página ou do YouTube, sem tradução. tipo: video | curso | texto | codigo | podcast
+
+temas:
+  - nome: Fundamentos de LLMs
+    conceitos: []
+    fontes:
+      - {tipo: video, idioma: en, titulo: "[1hr Talk] Intro to Large Language Models", autor: Andrej Karpathy, url: "https://www.youtube.com/watch?v=zjkBMFhNj_g"}
+      - {tipo: video, idioma: en, titulo: "Deep Dive into LLMs like ChatGPT", autor: Andrej Karpathy, url: "https://www.youtube.com/watch?v=7xTGNNLPyMI"}
+
+  - nome: Agentes, loop e multiagentes
+    conceitos: [loop-do-agente, agent-harness, multiagentes]
+    fontes:
+      - {tipo: video, idioma: en, titulo: "How We Build Effective Agents: Barry Zhang, Anthropic", autor: AI Engineer, url: "https://www.youtube.com/watch?v=D7_ipDqhtwk"}
+      - {tipo: texto, idioma: en, titulo: "Building effective agents", autor: Anthropic, url: "https://www.anthropic.com/engineering/building-effective-agents"}
+      - {tipo: texto, idioma: en, titulo: "How we built our multi-agent research system", autor: Anthropic, url: "https://www.anthropic.com/engineering/multi-agent-research-system"}
+
+  - nome: Google ADK
+    conceitos: []
+    aviso: "Vídeos de 2025, gravados antes do ADK 2.x. Os conceitos valem; a API mudou (Workflow em grafo). Confira sempre em https://adk.dev."
+    fontes:
+      - {tipo: video, idioma: en, titulo: "Introducing Agent Development Kit", autor: Google for Developers, url: "https://www.youtube.com/watch?v=zgrOwow_uTQ"}
+      - {tipo: video, idioma: en, titulo: "Getting started with Agent Development Kit", autor: Google for Developers, url: "https://www.youtube.com/watch?v=44C8u0CDtSo"}
+      - {tipo: curso, idioma: en, titulo: "ADK Crash Course - From Beginner To Expert", autor: Google Codelabs, url: "https://codelabs.developers.google.com/onramp/instructions"}
+      - {tipo: codigo, idioma: en, titulo: "google/adk-recipes", autor: Google, url: "https://github.com/google/adk-recipes"}
+
+  - nome: MCP
+    conceitos: [mcp]
+    fontes:
+      - {tipo: video, idioma: en, titulo: "Building Agents with Model Context Protocol - Full Workshop with Mahesh Murag of Anthropic", autor: AI Engineer, url: "https://www.youtube.com/watch?v=kQmXtrmQ5Zg"}
+      - {tipo: curso, idioma: en, titulo: "MCP: Build Rich-Context AI Apps with Anthropic", autor: DeepLearning.AI, url: "https://www.deeplearning.ai/short-courses/mcp-build-rich-context-ai-apps-with-anthropic/"}
+
+  - nome: A2A
+    conceitos: [a2a]
+    fontes:
+      - {tipo: curso, idioma: en, titulo: "A2A: The Agent2Agent Protocol", autor: DeepLearning.AI, url: "https://learn.deeplearning.ai/courses/a2a-the-agent2agent-protocol/information"}
+
+  - nome: RAG
+    conceitos: [rag-basico, rag-hibrido, rag-reranking, rag-agentico]
+    fontes:
+      - {tipo: video, idioma: en, titulo: "RAG From Scratch (playlist)", autor: LangChain, url: "https://www.youtube.com/playlist?list=PLfaIDFEXuae2LXbO1_PKyVJiQ23ZztA0x"}
+      - {tipo: video, idioma: en, titulo: "Learn RAG From Scratch – Python AI Tutorial from a LangChain Engineer", autor: freeCodeCamp.org, url: "https://www.youtube.com/watch?v=sVcwVQRHIc8"}
+      - {tipo: codigo, idioma: en, titulo: "langchain-ai/rag-from-scratch", autor: LangChain, url: "https://github.com/langchain-ai/rag-from-scratch"}
+
+  - nome: Engenharia de contexto
+    conceitos: [engenharia-de-contexto, memoria, cag]
+    fontes:
+      - {tipo: texto, idioma: en, titulo: "Effective context engineering for AI agents", autor: Anthropic, url: "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents"}
+      - {tipo: podcast, idioma: en, titulo: "Context Engineering for Agents - Lance Martin, LangChain", autor: Latent Space, url: "https://www.latent.space/p/context-engineering-for-agents-lance"}
+
+  - nome: Evals
+    conceitos: [evals]
+    fontes:
+      - {tipo: texto, idioma: en, titulo: "Your AI Product Needs Evals", autor: Hamel Husain, url: "https://hamel.dev/blog/posts/evals/"}
+      - {tipo: texto, idioma: en, titulo: "Using LLM-as-a-Judge For Evaluation: A Complete Guide", autor: Hamel Husain, url: "https://hamel.dev/blog/posts/llm-judge/"}
+      - {tipo: curso, idioma: en, titulo: "Evaluating AI Agents", autor: DeepLearning.AI, url: "https://www.deeplearning.ai/short-courses/evaluating-ai-agents/"}
+
+  - nome: Segurança e injeção de prompt
+    conceitos: [guardrails, humano-no-loop]
+    fontes:
+      - {tipo: video, idioma: en, titulo: "Prompt Injection, explained", autor: Simon Willison, url: "https://www.youtube.com/watch?v=FgxwCaL6UTA"}
+      - {tipo: video, idioma: en, titulo: "A RMC: Simon Willison on Industry's Tardy Response to the AI Prompt Injection Vulnerability", autor: RedMonk, url: "https://www.youtube.com/watch?v=tWp77I-L2KY"}
+      - {tipo: texto, idioma: en, titulo: "Simon Willison: Prompt injection (série de artigos)", autor: Simon Willison, url: "https://simonwillison.net/series/prompt-injection/"}

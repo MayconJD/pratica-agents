@@ -1,4 +1,6 @@
-"""Gera INDICE.md e llms.txt a partir de projeto.yaml, conceitos/ e decisoes/. Nunca edite à mão.
+"""Gera INDICE.md, FONTES.md e llms.txt a partir de projeto.yaml, fontes.yaml, conceitos/ e decisoes/.
+
+Nunca edite os gerados à mão.
 
 Também atualiza o trecho do README.md entre <!-- indice:inicio --> e <!-- indice:fim -->.
 Uso: python scripts/gerar_indice.py
@@ -109,6 +111,53 @@ def gerar() -> None:
         readme.write_text(novo, encoding="utf-8")
 
 
+ICONES = {"video": "vídeo", "curso": "curso", "texto": "texto", "codigo": "código", "podcast": "podcast"}
+
+
+def links_oficiais(md: Path) -> list[str]:
+    """Itens da seção '## Links oficiais' de um conceito, já em Markdown."""
+    texto = md.read_text(encoding="utf-8")
+    m = re.search(r"^## Links oficiais\s*\n(.*?)(?=^## |\Z)", texto, flags=re.M | re.S)
+    if not m:
+        return []
+    itens = []
+    for linha in m.group(1).splitlines():
+        if not linha.startswith("- "):
+            continue
+        linha = linha[2:].strip()
+        linha = re.sub(r"\]\((?!https?:)([^)]+)\)", r"](conceitos/\1)", linha)  # links relativos ao conceito
+        linha = re.sub(r"(?<!\()(?<!<)(https?://\S+)", r"<\1>", linha)  # URL nua vira link
+        itens.append(linha)
+    return itens
+
+
+def gerar_fontes() -> None:
+    dados = yaml.safe_load((RAIZ / "fontes.yaml").read_text(encoding="utf-8"))
+    partes = [
+        "# Fontes para estudar",
+        "",
+        "> Gerado por `scripts/gerar_indice.py` a partir de `fontes.yaml` e da seção \"Links oficiais\" de",
+        "> cada conceito. Não edite à mão. Links conferidos com `python scripts/verificar_fontes.py`.",
+        "> Quase tudo está em inglês; no YouTube, ative as legendas com tradução automática.",
+        "",
+        "## Vídeos, cursos e leituras por tema",
+    ]
+    for tema in dados["temas"]:
+        partes += ["", f"### {tema['nome']}"]
+        if tema.get("conceitos"):
+            partes.append("Conceitos: " + ", ".join(f"[{titulo(RAIZ / 'conceitos' / f'{c}.md')}](conceitos/{c}.md)" for c in tema["conceitos"]))
+        if tema.get("aviso"):
+            partes += ["", f"> {tema['aviso']}"]
+        partes += ["", "| tipo | título | autor | idioma |", "|---|---|---|---|"]
+        for f in tema["fontes"]:
+            partes.append(f"| {ICONES.get(f['tipo'], f['tipo'])} | [{f['titulo']}]({f['url']}) | {f['autor']} | {f['idioma']} |")
+    partes += ["", "## Links oficiais de cada conceito"]
+    for md in sorted((RAIZ / "conceitos").glob("*.md")):
+        partes += ["", f"### [{titulo(md)}](conceitos/{md.name})"] + [f"- {i}" for i in links_oficiais(md)]
+    (RAIZ / "FONTES.md").write_text("\n".join(partes) + "\n", encoding="utf-8")
+
+
 if __name__ == "__main__":
     gerar()
-    print("INDICE.md, llms.txt e README.md atualizados.")
+    gerar_fontes()
+    print("INDICE.md, FONTES.md, llms.txt e README.md atualizados.")

@@ -27,7 +27,8 @@ em 20 projetos, guiado pela skill `/study-guide`. Tese: medir antes de adicionar
 - `comum/` config, modelo, métricas, tracing, evals
 - `projetos/NN-nome/` projeto.yaml, README.md (≤400 palavras), agent.py, evals.json, test_*.py
 - `projetos/_modelo/` ponto de partida de todo projeto novo
-- `scripts/` gerar_indice.py, validar.py, gerar_pdf.py
+- `scripts/` gerar_indice.py (INDICE, FONTES, llms.txt), validar.py, gerar_pdf.py, verificar_fontes.py
+- `fontes.yaml` vídeos/cursos/leituras curados; nunca incluir link sem verificar
 - `.claude/skills/study-guide/SKILL.md` (≤150 linhas; lê conceitos sob demanda)
 
 ## Regras de conteúdo
