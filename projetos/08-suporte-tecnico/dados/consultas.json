@@ -1,0 +1,14 @@
+[
+  {"pergunta": "o que é o erro E-204?", "evidencia": "Segure o botão RESET por 30 segundos"},
+  {"pergunta": "apareceu E-102 no app", "evidencia": "Ative o DHCP"},
+  {"pergunta": "código E-301", "evidencia": "Deixe 10 centímetros livres"},
+  {"pergunta": "E-205 o que fazer", "evidencia": "tenta de novo sozinho em 10 minutos"},
+  {"pergunta": "a luz de força fica piscando laranja", "evidencia": "modo de recuperação"},
+  {"pergunta": "o aparelho desliga sozinho e fica quente", "evidencia": "Deixe 10 centímetros livres"},
+  {"pergunta": "a internet some toda noite", "evidencia": "Troque o canal do Wi-Fi"},
+  {"pergunta": "como deixo as visitas usarem a internet sem ver meus aparelhos", "evidencia": "Ative em Wi-Fi > Convidados"},
+  {"pergunta": "quero zerar tudo e voltar como veio da loja", "evidencia": "segure o RESET por 10 segundos"},
+  {"pergunta": "sinal fraco no quarto dos fundos", "evidencia": "instale um repetidor Aurora M2"},
+  {"pergunta": "bloquear o celular do meu filho depois das 22h", "evidencia": "defina horários de bloqueio"},
+  {"pergunta": "não lembro a senha da rede", "evidencia": "senha padrão está na etiqueta"}
+]

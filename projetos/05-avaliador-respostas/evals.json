@@ -1,0 +1,58 @@
+{
+  "casos": [
+    {
+      "id": "australia",
+      "entrada": "australia",
+      "criterios": {
+        "contem": [
+          "Vencedora: B"
+        ]
+      }
+    },
+    {
+      "id": "bissexto",
+      "entrada": "bissexto",
+      "criterios": {
+        "contem": [
+          "Vencedora: A"
+        ]
+      }
+    },
+    {
+      "id": "fervura",
+      "entrada": "fervura",
+      "criterios": {
+        "contem": [
+          "Vencedora: B"
+        ]
+      }
+    },
+    {
+      "id": "planeta",
+      "entrada": "planeta",
+      "criterios": {
+        "contem": [
+          "Vencedora: B"
+        ]
+      }
+    },
+    {
+      "id": "casmurro",
+      "entrada": "casmurro",
+      "criterios": {
+        "contem": [
+          "Vencedora: A"
+        ]
+      }
+    },
+    {
+      "id": "fotossintese",
+      "entrada": "fotossintese",
+      "criterios": {
+        "contem": [
+          "Vencedora: A"
+        ]
+      }
+    }
+  ]
+}

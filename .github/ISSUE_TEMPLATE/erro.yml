@@ -1,0 +1,20 @@
+name: Erro
+description: Algo não funciona como o README diz
+labels: [bug]
+body:
+  - type: input
+    id: onde
+    attributes:
+      label: Projeto ou arquivo
+    validations: {required: true}
+  - type: textarea
+    id: passos
+    attributes:
+      label: Comando que você rodou e o que aconteceu
+      render: shell
+    validations: {required: true}
+  - type: input
+    id: ambiente
+    attributes:
+      label: Sistema, versão do Python e MODELO
+    validations: {required: true}

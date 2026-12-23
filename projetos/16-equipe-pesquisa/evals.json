@@ -1,0 +1,6 @@
+{
+  "casos": [
+    {"id": "morador-novo", "entrada": "Sou novo em Vale Azul: como funciona o ônibus da linha 12 no sábado, a coleta de recicláveis e o desconto do IPTU?", "criterios": {"contem": ["40 minutos", "terças", "8%"]}},
+    {"id": "fim-de-semana", "entrada": "Planejando o domingo: a feira livre, o ônibus da linha 12 e a biblioteca municipal?", "criterios": {"contem": ["Rio Claro", "não circula", "segunda a sexta"]}}
+  ]
+}

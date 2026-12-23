@@ -1,0 +1,7 @@
+{
+  "casos": [
+    {"id": "garrafas-recife", "entrada": "Quero 50 garrafas térmicas entregues em Recife. Dá para gravar nosso logo?", "criterios": {"contem": ["3595.5", "7 dias", "laser"]}},
+    {"id": "tenis-curitiba", "entrada": "Orçamento de 120 tênis de corrida para Curitiba, com logo.", "criterios": {"contem": ["29569.8", "4 dias", "não aceita"]}},
+    {"id": "fones-manaus", "entrada": "Preciso de 10 fones bluetooth em Manaus.", "criterios": {"contem": ["1990.0", "10 dias"]}}
+  ]
+}

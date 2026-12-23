@@ -1,0 +1,6 @@
+numero: "02"
+nome: Pesquisador com ferramentas
+ensina: loop do agente, limite de passos
+nivel: iniciante
+conceitos: [loop-do-agente, custo-inferencia, observabilidade]
+decisoes: [workflow-ou-autonomo]

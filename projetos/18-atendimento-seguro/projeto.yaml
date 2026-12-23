@@ -1,0 +1,6 @@
+numero: "18"
+nome: Atendimento seguro
+ensina: guardrails, injeção de prompt, humano no loop
+nivel: avancado
+conceitos: [guardrails, humano-no-loop, agent-harness]
+decisoes: [workflow-ou-autonomo]

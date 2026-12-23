@@ -1,0 +1,6 @@
+numero: "16"
+nome: Equipe de pesquisa
+ensina: coordenador, contexto próprio, síntese
+nivel: avancado
+conceitos: [multiagentes, engenharia-de-contexto, loop-do-agente]
+decisoes: [um-ou-varios-agentes, workflow-ou-autonomo]

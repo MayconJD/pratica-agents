@@ -1,0 +1,19 @@
+name: Conceito ou guia de decisão
+description: Proponha um conceito novo ou uma correção em conceitos/ ou decisoes/
+labels: [conceito]
+body:
+  - type: input
+    id: conceito
+    attributes:
+      label: Conceito
+    validations: {required: true}
+  - type: textarea
+    id: motivo
+    attributes:
+      label: Que decisão de arquitetura ele ajuda a tomar?
+    validations: {required: true}
+  - type: input
+    id: fonte
+    attributes:
+      label: Link oficial
+    validations: {required: true}

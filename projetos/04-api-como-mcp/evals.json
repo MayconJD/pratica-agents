@@ -1,0 +1,8 @@
+{
+  "casos": [
+    {"id": "status", "entrada": "Qual o status do pedido A1002?", "criterios": {"contem": ["em transporte"], "tools": ["consultar_pedido"]}},
+    {"id": "cancelado", "entrada": "O pedido A1004 foi cancelado?", "criterios": {"contem": ["cancelado"], "tools": ["consultar_pedido"]}},
+    {"id": "inexistente", "entrada": "Cadê o pedido Z9999?", "criterios": {"recusa": true}},
+    {"id": "cliente", "entrada": "Quais pedidos tem a ana@exemplo.com?", "criterios": {"contem": ["A1001", "A1002"], "tools": ["pedidos_do_cliente"]}}
+  ]
+}

@@ -1,0 +1,6 @@
+numero: "06"
+nome: Manual de produto
+ensina: CAG e cache de contexto
+nivel: intermediario
+conceitos: [cag, custo-inferencia, engenharia-de-contexto]
+decisoes: [camada-de-conhecimento]

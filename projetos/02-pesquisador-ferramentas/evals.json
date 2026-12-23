@@ -1,0 +1,9 @@
+{
+  "casos": [
+    {"id": "onibus-sabado", "entrada": "De quanto em quanto tempo passa o ônibus da linha 12 no sábado?", "criterios": {"contem": ["40 minutos"], "tools": ["buscar", "ler_pagina"], "max_chamadas_llm": 4}},
+    {"id": "eletronicos", "entrada": "Onde descarto eletrônicos velhos e em que horário?", "criterios": {"algum_de": ["Ecoponto", "8h"], "tools": ["buscar"], "max_chamadas_llm": 4}},
+    {"id": "iptu", "entrada": "Qual o desconto do IPTU em cota única?", "criterios": {"contem": ["8%"], "max_chamadas_llm": 4}},
+    {"id": "biblioteca", "entrada": "Quantos livros posso pegar emprestado na biblioteca?", "criterios": {"contem": ["3 livros"], "max_chamadas_llm": 4}},
+    {"id": "inexistente", "entrada": "Qual o telefone do corpo de bombeiros de Vale Azul?", "criterios": {"recusa": true, "max_chamadas_llm": 4}}
+  ]
+}

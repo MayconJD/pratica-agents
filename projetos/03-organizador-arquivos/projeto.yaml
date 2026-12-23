@@ -1,0 +1,6 @@
+numero: "03"
+nome: Organizador de arquivos
+ensina: consumir um servidor MCP
+nivel: iniciante
+conceitos: [mcp, guardrails, engenharia-de-contexto]
+decisoes: [tool-mcp-ou-agente]

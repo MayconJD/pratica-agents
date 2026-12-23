@@ -1,0 +1,26 @@
+name: Proposta de projeto
+description: Sugira um projeto que ensine uma decisão de arquitetura
+labels: [projeto]
+body:
+  - type: input
+    id: decisao
+    attributes:
+      label: Que decisão o projeto ensina?
+      placeholder: "Ex.: quando um reranker se paga"
+    validations: {required: true}
+  - type: textarea
+    id: problema
+    attributes:
+      label: Problema real
+      description: Quem sofre, e quanto custa errar.
+    validations: {required: true}
+  - type: textarea
+    id: medicao
+    attributes:
+      label: Como medir a diferença entre a versão simples e a melhorada?
+    validations: {required: true}
+  - type: textarea
+    id: nao-usar
+    attributes:
+      label: Quando NÃO usar?
+    validations: {required: true}

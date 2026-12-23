@@ -1,0 +1,6 @@
+numero: "20"
+nome: Sistema completo
+ensina: harness, observabilidade e todas as decisões
+nivel: avancado
+conceitos: [agent-harness, observabilidade, guardrails, humano-no-loop, ai-gateway, rag-agentico, evals]
+decisoes: [um-ou-varios-agentes, camada-de-conhecimento, qual-rag, workflow-ou-autonomo, tool-mcp-ou-agente]

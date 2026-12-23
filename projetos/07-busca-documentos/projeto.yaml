@@ -1,0 +1,6 @@
+numero: "07"
+nome: Busca em documentos
+ensina: RAG básico, chunking, recall
+nivel: intermediario
+conceitos: [rag-basico, evals]
+decisoes: [camada-de-conhecimento, qual-rag]

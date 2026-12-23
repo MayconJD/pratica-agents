@@ -1,0 +1,6 @@
+numero: "10"
+nome: Consulta a normas
+ensina: KAG e GraphRAG
+nivel: avancado
+conceitos: [kag, graphrag, rag-hibrido, rag-agentico]
+decisoes: [camada-de-conhecimento, qual-rag]

@@ -1,0 +1,12 @@
+{
+  "casos": [
+    {"id": "sql-marco", "entrada": "Qual foi o total vendido em março?", "criterios": {"contem": ["52142.4"]}},
+    {"id": "sql-regiao", "entrada": "Qual região vendeu mais em abril?", "criterios": {"contem": ["Centro-Oeste"]}},
+    {"id": "rag-ferias", "entrada": "Quantos dias de férias posso vender?", "criterios": {"contem": ["10 dias"]}},
+    {"id": "rag-auxilio", "entrada": "Qual o valor do auxílio home office?", "criterios": {"contem": ["R$ 150"]}},
+    {"id": "cag-luz", "entrada": "A luz laranja da cafeteira está piscando, o que eu faço?", "criterios": {"algum_de": ["descalcific", "vinagre"]}},
+    {"id": "cag-jarra", "entrada": "Posso tirar a jarra da cafeteira no meio do preparo?", "criterios": {"contem": ["30 segundos"]}},
+    {"id": "kag-excecao", "entrada": "Um técnico T2 pode trabalhar sozinho com solventes às 19h?", "criterios": {"contem": ["não pode"]}},
+    {"id": "kag-epi", "entrada": "Quais equipamentos preciso para manusear solventes no laboratório?", "criterios": {"contem": ["luvas", "óculos"]}}
+  ]
+}

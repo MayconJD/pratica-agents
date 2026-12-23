@@ -1,0 +1,10 @@
+{
+  "casos": [
+    {"id": "descalcificar", "entrada": "A luz laranja está piscando, o que eu faço?", "criterios": {"algum_de": ["descalcifica", "vinagre"]}},
+    {"id": "proporcao", "entrada": "Qual a proporção de vinagre e água para limpar o calcário?", "criterios": {"contem": ["1 parte de vinagre"]}},
+    {"id": "jarra", "entrada": "Posso tirar a jarra no meio do preparo?", "criterios": {"contem": ["30 segundos"]}},
+    {"id": "garantia", "entrada": "A garantia cobre se a jarra quebrar?", "criterios": {"contem": ["não cobre jarra quebrada"]}},
+    {"id": "aquecimento", "entrada": "Quanto tempo o café fica quente na placa?", "criterios": {"contem": ["40 minutos"]}},
+    {"id": "fora", "entrada": "A cafeteira faz cappuccino com leite vaporizado?", "criterios": {"recusa": true}}
+  ]
+}

@@ -1,0 +1,14 @@
+[
+  {"pergunta": "Em quantos períodos posso dividir as férias?", "evidencia": "podem ser divididas em até três períodos"},
+  {"pergunta": "Com quanta antecedência devo pedir férias?", "evidencia": "no mínimo 45 dias de antecedência"},
+  {"pergunta": "Quantos dias de férias posso vender?", "evidencia": "pode vender até 10 dias de férias"},
+  {"pergunta": "Qual o valor do auxílio home office?", "evidencia": "auxílio home office de R$ 150 por mês"},
+  {"pergunta": "Posso trabalhar de outro país?", "evidencia": "permitido por até 30 dias por ano"},
+  {"pergunta": "Qual o limite diário de alimentação em viagem?", "evidencia": "R$ 120 por dia"},
+  {"pergunta": "Qual o prazo para lançar uma despesa de viagem?", "evidencia": "em até 30 dias após a viagem"},
+  {"pergunta": "Quanto é o vale-refeição?", "evidencia": "Vale-refeição de R$ 45 por dia útil"},
+  {"pergunta": "A empresa paga curso?", "evidencia": "Reembolso de 50% de cursos ligados à função"},
+  {"pergunta": "Qual o tamanho mínimo da senha?", "evidencia": "pelo menos 12 caracteres"},
+  {"pergunta": "Em quanto tempo devo reportar um phishing?", "evidencia": "reportada em até 1 hora"},
+  {"pergunta": "Cerveja no jantar da viagem é reembolsada?", "evidencia": "Bebida alcoólica não é reembolsável"}
+]

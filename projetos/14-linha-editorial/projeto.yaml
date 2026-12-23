@@ -1,0 +1,6 @@
+numero: "14"
+nome: Linha editorial
+ensina: workflow sequencial, paralelo e em loop
+nivel: intermediario
+conceitos: [loop-do-agente, multiagentes, evals]
+decisoes: [workflow-ou-autonomo]

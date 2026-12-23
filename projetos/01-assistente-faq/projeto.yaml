@@ -1,0 +1,6 @@
+numero: "01"
+nome: Assistente de FAQ
+ensina: agente único, linha de base, tracing
+nivel: iniciante
+conceitos: [loop-do-agente, evals, observabilidade, custo-inferencia, engenharia-de-contexto]
+decisoes: [um-ou-varios-agentes, camada-de-conhecimento]

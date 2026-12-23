@@ -1,0 +1,6 @@
+numero: "12"
+nome: Roteador de conhecimento
+ensina: "RAG agêntico: escolher entre SQL, RAG, CAG, KAG"
+nivel: avancado
+conceitos: [rag-agentico, jev, text-to-sql, cag, kag, custo-inferencia]
+decisoes: [camada-de-conhecimento, tool-mcp-ou-agente]

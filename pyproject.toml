@@ -1,0 +1,40 @@
+[project]
+name = "estudos-llm"
+version = "0.1.0"
+description = "Aprenda a arquitetar agentes de IA na prática com Google ADK 2.x"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = [
+  "google-adk[a2a,mcp]==2.17.1",
+  "litellm==1.115.0",
+  "python-dotenv>=1.0",
+  "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.2.0", "ruff==0.17.8"]
+semantico = ["sentence-transformers>=3.0"]
+pdf = ["markdown>=3.6"]
+
+[tool.pytest.ini_options]
+testpaths = ["comum", "projetos"]
+addopts = "--import-mode=importlib -q"
+pythonpath = ["."]
+filterwarnings = ["ignore::DeprecationWarning", "ignore::UserWarning"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+extend-exclude = [".venv"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E501"]
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["comum"]

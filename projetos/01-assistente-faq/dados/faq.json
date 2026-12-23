@@ -1,0 +1,14 @@
+[
+  {"id": "troca", "pergunta": "Qual o prazo para troca de produto?", "resposta": "Você pode trocar em até 7 dias corridos após o recebimento, com a etiqueta e a nota fiscal."},
+  {"id": "devolucao", "pergunta": "Como faço para devolver e receber o dinheiro de volta?", "resposta": "Abra um pedido de devolução em Minha Conta > Pedidos. O reembolso cai em até 10 dias úteis após recebermos o produto."},
+  {"id": "frete", "pergunta": "O frete é grátis?", "resposta": "O frete é grátis para compras acima de R$ 200 nas regiões Sul e Sudeste."},
+  {"id": "prazo-entrega", "pergunta": "Quanto tempo demora a entrega?", "resposta": "A entrega leva de 3 a 8 dias úteis, conforme o CEP. O prazo exato aparece no carrinho."},
+  {"id": "rastreio", "pergunta": "Como rastreio meu pedido?", "resposta": "O código de rastreio chega por e-mail quando o pedido é despachado e também fica em Minha Conta > Pedidos."},
+  {"id": "pagamento", "pergunta": "Quais formas de pagamento vocês aceitam?", "resposta": "Aceitamos Pix, boleto e cartão de crédito em até 6 vezes sem juros."},
+  {"id": "pix", "pergunta": "O Pix tem desconto?", "resposta": "Sim, pagamentos via Pix têm 5% de desconto aplicado no fechamento do pedido."},
+  {"id": "cancelar", "pergunta": "Posso cancelar um pedido?", "resposta": "Pode cancelar sem custo enquanto o pedido não foi despachado, em Minha Conta > Pedidos."},
+  {"id": "garantia", "pergunta": "Os produtos têm garantia?", "resposta": "Todos os produtos têm 90 dias de garantia legal; eletrônicos têm mais 12 meses de garantia do fabricante."},
+  {"id": "loja-fisica", "pergunta": "Vocês têm loja física?", "resposta": "Não, a Loja Aurora vende somente pela internet."},
+  {"id": "atendimento", "pergunta": "Qual o horário do atendimento?", "resposta": "O atendimento humano funciona de segunda a sexta, das 9h às 18h, pelo chat do site."},
+  {"id": "nota-fiscal", "pergunta": "Onde encontro a nota fiscal?", "resposta": "A nota fiscal vai junto com o produto e também fica disponível em Minha Conta > Pedidos."}
+]

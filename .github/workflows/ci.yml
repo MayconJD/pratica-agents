@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    env:
+      MODELO: simulado   # testes sem chave e sem custo
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Instalar
+        run: pip install -e ".[dev]"
+      - name: Lint
+        run: ruff check .
+      - name: Testes com modelo simulado
+        run: pytest
+      - name: Estrutura, limites e links internos
+        run: python scripts/validar.py
+      - name: Índice gerado está atualizado
+        run: |
+          python scripts/gerar_indice.py
+          git diff --exit-code -- INDICE.md llms.txt README.md || (echo "Rode python scripts/gerar_indice.py e faça commit." && exit 1)

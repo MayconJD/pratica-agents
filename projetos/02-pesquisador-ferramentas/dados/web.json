@@ -1,0 +1,8 @@
+[
+  {"url": "valeazul.gov/onibus", "titulo": "Linhas de ônibus de Vale Azul", "texto": "A linha 12 liga o Centro ao Bairro Alto. Em dias úteis sai a cada 20 minutos, das 5h às 23h. Aos sábados sai a cada 40 minutos, das 6h às 22h. Aos domingos não circula. A tarifa é de R$ 4,50 e estudantes pagam meia."},
+  {"url": "valeazul.gov/coleta", "titulo": "Coleta de lixo e reciclagem", "texto": "A coleta comum passa às segundas, quartas e sextas no período da manhã. A coleta seletiva de recicláveis passa às terças no Centro e às quintas nos demais bairros. Eletrônicos devem ser levados ao Ecoponto da Rua das Flores."},
+  {"url": "valeazul.gov/ecoponto", "titulo": "Ecoponto da Rua das Flores", "texto": "O Ecoponto recebe eletrônicos, pilhas, óleo de cozinha e móveis velhos. Funciona de terça a sábado, das 8h às 17h. É preciso apresentar comprovante de residência em Vale Azul."},
+  {"url": "valeazul.gov/iptu", "titulo": "IPTU 2026", "texto": "O IPTU 2026 pode ser pago em cota única até 10 de março, com 8% de desconto, ou em até 10 parcelas mensais sem desconto. A segunda via está no portal do contribuinte."},
+  {"url": "valeazul.gov/biblioteca", "titulo": "Biblioteca Municipal", "texto": "A Biblioteca Municipal fica na Praça Central e abre de segunda a sexta, das 9h às 20h. O empréstimo é de até 3 livros por 14 dias, com uma renovação online."},
+  {"url": "blog.valeazul.net/feira", "titulo": "Feira de domingo", "texto": "A feira livre acontece todo domingo na Avenida Rio Claro, das 6h às 13h, com mais de 80 barracas de produtores locais."}
+]

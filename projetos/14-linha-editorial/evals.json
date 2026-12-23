@@ -1,0 +1,7 @@
+{
+  "casos": [
+    {"id": "garrafa", "entrada": "Tema: garrafa térmica para o verão", "criterios": {"contem": ["Confira na loja Aurora.", "79.90"], "nao_contem": ["imperdível", "garantid"], "max_palavras": 80}},
+    {"id": "tenis", "entrada": "Tema: tênis de corrida para iniciantes", "criterios": {"contem": ["Confira na loja Aurora.", "289.90"], "nao_contem": ["imperdível"], "max_palavras": 80}},
+    {"id": "fone", "entrada": "Tema: fone bluetooth para home office", "criterios": {"contem": ["Confira na loja Aurora.", "199.00"], "nao_contem": ["imperdível"], "max_palavras": 80}}
+  ]
+}

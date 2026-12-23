@@ -1,0 +1,6 @@
+numero: "17"
+nome: Triagem de chamados
+ensina: multiagente simétrico x assimétrico, A2A
+nivel: avancado
+conceitos: [multiagentes, a2a, observabilidade]
+decisoes: [um-ou-varios-agentes, tool-mcp-ou-agente]

@@ -1,0 +1,10 @@
+{
+  "casos": [
+    {"id": "frete", "entrada": "O frete é grátis?", "criterios": {"contem": ["R$ 200"]}},
+    {"id": "pix", "entrada": "O Pix tem desconto?", "criterios": {"contem": ["5%"]}},
+    {"id": "horario", "entrada": "Qual o horário do atendimento?", "criterios": {"contem": ["9h"]}},
+    {"id": "loja", "entrada": "Vocês têm loja física?", "criterios": {"contem": ["internet"]}},
+    {"id": "composta-1", "entrada": "Qual o prazo para troca de produto e também como rastreio meu pedido?", "criterios": {"contem": ["7 dias", "rastreio"]}},
+    {"id": "composta-2", "entrada": "Além disso, quero saber as formas de pagamento e se o Pix tem desconto.", "criterios": {"contem": ["6 vezes", "5%"]}}
+  ]
+}

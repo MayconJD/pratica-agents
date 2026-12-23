@@ -1,0 +1,6 @@
+numero: "04"
+nome: API própria como MCP
+ensina: criar um servidor MCP
+nivel: intermediario
+conceitos: [mcp, observabilidade]
+decisoes: [tool-mcp-ou-agente]

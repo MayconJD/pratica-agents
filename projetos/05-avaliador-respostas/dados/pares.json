@@ -1,0 +1,8 @@
+[
+  {"id": "australia", "pergunta": "Qual é a capital da Austrália?", "a": "A capital da Austrália é Sydney, a maior e mais famosa cidade do país, conhecida pela Opera House e pela Harbour Bridge.", "b": "Canberra.", "referencia": "Canberra é a capital da Austrália.", "humano": "B"},
+  {"id": "bissexto", "pergunta": "Quantos dias tem um ano bissexto?", "a": "366 dias.", "b": "365 dias.", "referencia": "Um ano bissexto tem 366 dias.", "humano": "A"},
+  {"id": "fervura", "pergunta": "A água pura ferve a quantos graus ao nível do mar?", "a": "90 °C.", "b": "100 °C.", "referencia": "100 graus Celsius ao nível do mar.", "humano": "B"},
+  {"id": "planeta", "pergunta": "Qual o maior planeta do Sistema Solar?", "a": "Saturno, por causa dos anéis enormes que aumentam seu tamanho aparente.", "b": "Júpiter.", "referencia": "Júpiter é o maior planeta do Sistema Solar.", "humano": "B"},
+  {"id": "casmurro", "pergunta": "Quem escreveu Dom Casmurro?", "a": "Machado de Assis.", "b": "José de Alencar.", "referencia": "Dom Casmurro foi escrito por Machado de Assis.", "humano": "A"},
+  {"id": "fotossintese", "pergunta": "O que a planta produz na fotossíntese além de glicose?", "a": "Oxigênio, liberado na atmosfera como subproduto da quebra da molécula de água.", "b": "Gás carbônico.", "referencia": "A fotossíntese produz glicose e libera oxigênio.", "humano": "A"}
+]

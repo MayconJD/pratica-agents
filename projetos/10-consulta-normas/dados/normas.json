@@ -1,0 +1,8 @@
+[
+  {"id": "NIL-01", "titulo": "EPI no laboratório", "ano": 2023, "texto": "Todo acesso ao laboratório exige jaleco de algodão e óculos de proteção.", "cita": [], "revoga": [], "excecao_de": null},
+  {"id": "NIL-02", "titulo": "Manuseio de solventes", "ano": 2023, "texto": "Solventes só podem ser manuseados dentro da capela de exaustão, com luvas nitrílicas, além do EPI da NIL-01.", "cita": ["NIL-01"], "revoga": [], "excecao_de": null},
+  {"id": "NIL-03", "titulo": "Horário de acesso", "ano": 2024, "texto": "O acesso ao laboratório é permitido das 7h às 19h, de segunda a sexta.", "cita": [], "revoga": [], "excecao_de": null},
+  {"id": "NIL-04", "titulo": "Trabalho individual", "ano": 2024, "texto": "É proibido trabalhar sozinho no laboratório quando houver manuseio de solventes.", "cita": ["NIL-02"], "revoga": [], "excecao_de": null},
+  {"id": "NIL-05", "titulo": "Novo horário de acesso", "ano": 2026, "texto": "O acesso ao laboratório é permitido das 6h às 22h, de segunda a sábado. Após as 20h, só em dupla.", "cita": [], "revoga": ["NIL-03"], "excecao_de": null},
+  {"id": "NIL-06", "titulo": "Exceção para técnicos T2", "ano": 2026, "texto": "Técnicos com certificação T2 podem trabalhar sozinhos com solventes até as 18h.", "cita": ["NIL-04"], "revoga": [], "excecao_de": "NIL-04", "condicao": {"certificacao": "T2", "hora_max": 18}}
+]

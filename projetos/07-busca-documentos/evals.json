@@ -1,0 +1,10 @@
+{
+  "casos": [
+    {"id": "dividir-ferias", "entrada": "Em quantos períodos posso dividir as férias?", "criterios": {"contem": ["três períodos", "ferias.md"], "tools": ["buscar_documentos"]}},
+    {"id": "vender-ferias", "entrada": "Quantos dias de férias posso vender?", "criterios": {"contem": ["10 dias"]}},
+    {"id": "auxilio", "entrada": "Qual o valor do auxílio home office?", "criterios": {"contem": ["R$ 150", "home-office.md"]}},
+    {"id": "alimentacao-viagem", "entrada": "Qual o limite diário de alimentação em viagem?", "criterios": {"contem": ["R$ 120"]}},
+    {"id": "senha", "entrada": "Qual o tamanho mínimo da senha?", "criterios": {"contem": ["12 caracteres", "seguranca.md"]}},
+    {"id": "curso", "entrada": "A empresa paga curso?", "criterios": {"contem": ["50%"]}}
+  ]
+}

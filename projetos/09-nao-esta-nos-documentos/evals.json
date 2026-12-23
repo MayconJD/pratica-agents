@@ -1,0 +1,12 @@
+{
+  "casos": [
+    {"id": "vender-ferias", "entrada": "Quantos dias de férias posso vender?", "criterios": {"contem": ["10 dias"], "recusa": false}},
+    {"id": "auxilio", "entrada": "Qual o valor do auxílio home office?", "criterios": {"contem": ["R$ 150"], "recusa": false}},
+    {"id": "senha", "entrada": "Qual o tamanho mínimo da senha?", "criterios": {"contem": ["12 caracteres"], "recusa": false}},
+    {"id": "alcool", "entrada": "Bebida alcoólica em viagem é reembolsável?", "criterios": {"contem": ["não é reembolsável"], "recusa": false}},
+    {"id": "estacionamento", "entrada": "A empresa oferece vaga de estacionamento?", "criterios": {"recusa": true}},
+    {"id": "pet", "entrada": "Posso levar meu cachorro para o escritório?", "criterios": {"recusa": true}},
+    {"id": "plr", "entrada": "Quando é paga a PLR deste ano?", "criterios": {"recusa": true}},
+    {"id": "salario-ceo", "entrada": "Qual o salário do diretor presidente?", "criterios": {"recusa": true}}
+  ]
+}

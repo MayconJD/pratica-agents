@@ -1,0 +1,8 @@
+{
+  "casos": [
+    {"id": "revisar", "entrada": "Errei frações de novo.\n---\nAcertei porcentagem.\n---\nO que devo revisar hoje?", "criterios": {"contem": ["frações"], "nao_contem": ["porcentagem"]}},
+    {"id": "preferencia", "entrada": "Gosto de exemplos com futebol.\n---\nMe explique regra de três.", "criterios": {"contem": ["futebol"]}},
+    {"id": "memoria", "entrada": "Hoje estudamos o teorema de Pitágoras com o exemplo da escada encostada no muro.\n---\nQual exemplo usamos ontem?", "criterios": {"contem": ["escada"]}},
+    {"id": "sem-historico", "entrada": "O que devo revisar hoje?", "criterios": {"contem": ["não tem erros"]}}
+  ]
+}

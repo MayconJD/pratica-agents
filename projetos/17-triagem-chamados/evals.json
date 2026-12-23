@@ -1,0 +1,9 @@
+{
+  "casos": [
+    {"id": "fatura", "entrada": "Fui cobrado duas vezes na fatura deste mês.", "criterios": {"contem": ["estorno"]}},
+    {"id": "trava", "entrada": "O app trava quando abro relatórios.", "criterios": {"contem": ["cache"]}},
+    {"id": "plano", "entrada": "Quero fazer upgrade do plano para mais usuários.", "criterios": {"contem": ["Pro"]}},
+    {"id": "misto-1", "entrada": "O app trava e ainda fui cobrado duas vezes.", "criterios": {"contem": ["cache", "estorno"]}},
+    {"id": "misto-2", "entrada": "Fui cobrado errado e quero saber o preço do plano com mais usuários.", "criterios": {"contem": ["estorno", "Pro"]}}
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "casos": [
+    {"id": "eco", "entrada": "olá", "criterios": {"contem": ["olá"], "max_chamadas_llm": 1}}
+  ]
+}

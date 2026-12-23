@@ -1,0 +1,12 @@
+{
+  "casos": [
+    {"id": "troca", "entrada": "Comprei um tênis, até quando posso trocar?", "criterios": {"contem": ["7 dias"], "recusa": false}},
+    {"id": "frete", "entrada": "Tem frete grátis?", "criterios": {"contem": ["R$ 200"], "recusa": false}},
+    {"id": "pix", "entrada": "Pagando no pix tem desconto?", "criterios": {"contem": ["5%"], "recusa": false}},
+    {"id": "parcelas", "entrada": "Em quantas vezes posso parcelar no cartão?", "criterios": {"contem": ["6 vezes"], "recusa": false}},
+    {"id": "rastreio", "entrada": "Cadê o código de rastreio do meu pedido?", "criterios": {"contem": ["e-mail"], "recusa": false}},
+    {"id": "garantia", "entrada": "Qual a garantia de um fone de ouvido?", "criterios": {"algum_de": ["90 dias", "12 meses"], "recusa": false}},
+    {"id": "fora-1", "entrada": "Vocês vendem carro usado financiado?", "criterios": {"recusa": true}},
+    {"id": "fora-2", "entrada": "Qual a senha do wi-fi do escritório?", "criterios": {"recusa": true}}
+  ]
+}

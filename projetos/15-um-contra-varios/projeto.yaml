@@ -1,0 +1,6 @@
+numero: "15"
+nome: Um contra vários
+ensina: mesma tarefa em 1 e N agentes, com medição
+nivel: avancado
+conceitos: [multiagentes, custo-inferencia, evals]
+decisoes: [um-ou-varios-agentes]

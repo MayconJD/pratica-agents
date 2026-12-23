@@ -1,0 +1,6 @@
+[
+  {"numero": "A1001", "cliente": "ana@exemplo.com", "status": "entregue", "total": 189.90, "itens": ["tênis corrida"], "previsao": "2026-12-02"},
+  {"numero": "A1002", "cliente": "ana@exemplo.com", "status": "em transporte", "total": 59.00, "itens": ["meia esportiva"], "previsao": "2026-12-26"},
+  {"numero": "A1003", "cliente": "bruno@exemplo.com", "status": "aguardando pagamento", "total": 320.00, "itens": ["fone bluetooth"], "previsao": null},
+  {"numero": "A1004", "cliente": "carla@exemplo.com", "status": "cancelado", "total": 75.50, "itens": ["garrafa térmica"], "previsao": null}
+]

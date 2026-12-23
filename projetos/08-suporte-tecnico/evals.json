@@ -1,0 +1,10 @@
+{
+  "casos": [
+    {"id": "e204", "entrada": "o que é o erro E-204?", "criterios": {"contem": ["RESET por 30 segundos"], "tools": ["buscar_suporte"]}},
+    {"id": "e102", "entrada": "apareceu E-102 no app", "criterios": {"contem": ["DHCP"]}},
+    {"id": "quente", "entrada": "o aparelho desliga sozinho e fica quente", "criterios": {"contem": ["10 centímetros"]}},
+    {"id": "noite", "entrada": "a internet some toda noite", "criterios": {"contem": ["canal"]}},
+    {"id": "visitas", "entrada": "como deixo as visitas usarem a internet sem ver meus aparelhos", "criterios": {"contem": ["Convidados"]}},
+    {"id": "zerar", "entrada": "quero zerar tudo e voltar como veio da loja", "criterios": {"contem": ["10 segundos"]}}
+  ]
+}

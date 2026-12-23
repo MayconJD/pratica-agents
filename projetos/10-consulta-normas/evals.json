@@ -1,0 +1,10 @@
+{
+  "casos": [
+    {"id": "epi", "entrada": "Que EPI é obrigatório para entrar no laboratório?", "criterios": {"contem": ["óculos"]}},
+    {"id": "epi-solvente", "entrada": "Quais equipamentos preciso para manusear solventes?", "criterios": {"contem": ["luvas", "óculos"]}},
+    {"id": "horario", "entrada": "Até que horas é permitido o acesso ao laboratório?", "criterios": {"contem": ["22h"], "nao_contem": ["19h"]}},
+    {"id": "excecao-sim", "entrada": "Um técnico T2 pode trabalhar sozinho com solventes às 17h?", "criterios": {"contem": ["pode"], "nao_contem": ["não pode"]}},
+    {"id": "excecao-nao", "entrada": "Um técnico T2 pode trabalhar sozinho com solventes às 19h?", "criterios": {"contem": ["não pode"]}},
+    {"id": "sem-t2", "entrada": "Um estagiário pode trabalhar sozinho com solventes às 10h?", "criterios": {"contem": ["não pode"]}}
+  ]
+}

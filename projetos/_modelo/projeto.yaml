@@ -1,0 +1,6 @@
+numero: "00"
+nome: Nome do projeto
+ensina: o conceito central em poucas palavras
+nivel: iniciante  # iniciante | intermediario | avancado
+conceitos: [evals]          # nomes de arquivos em conceitos/ (sem .md)
+decisoes: []                # nomes de arquivos em decisoes/ (sem .md)
